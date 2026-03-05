@@ -1,0 +1,16 @@
+#include <iostream>
+
+int main() {
+    double polegadas, centimetros;
+
+    std::cout << "--- Conversor de Medidas ---" << std::endl;
+    std::cout << "Introduza a medida em polegadas: ";
+    std::cin >> polegadas;
+
+    // Cálculo da conversão [cite: 19]
+    centimetros = polegadas * 2.54;
+
+    std::cout << polegadas << " polegadas equivalem a " << centimetros << " centimetros." << std::endl;
+
+    return 0;
+}
